@@ -2,9 +2,9 @@
 
 ![SNuBIC — Structure-preserving Numerical Methods for Bulk- and Interface-Coupling of Heterogeneous Models](./snubic-banner1.jpg)
 
-# SNuBIC
-
 ### Structure-preserving Numerical Methods for Bulk- and Interface-Coupling of Heterogeneous Models
+
+# SNuBIC
 
 **DFG Research Unit FOR 5409**
 
