@@ -1,6 +1,6 @@
 <div align="center">
 
-![SNuBIC — Structure-preserving Numerical Methods for Bulk- and Interface-Coupling of Heterogeneous Models](./snubic-banner.jpg)
+![SNuBIC — Structure-preserving Numerical Methods for Bulk- and Interface-Coupling of Heterogeneous Models](./snubic-banner1.jpg)
 
 # SNuBIC
 
